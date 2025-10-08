@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Clave</title>
+  <style>
+      @import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
+
+      body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #120000, #330000);
+        font-family: 'Metal Mania', cursive, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #ff4d4d;
+        text-shadow:
+          0 0 10px #ff0000,
+          0 0 20px #cc0000,
+          0 0 40px #880000;
+      }
+
+      .claveContainer {
+        background: linear-gradient(135deg, #330000cc, #660000cc);
+        padding: 4rem 4rem;
+        border-radius: 30px;
+        box-shadow:
+          0 0 30px #ff3333,
+          inset 0 0 20px #990000cc;
+        width: 440px;
+        text-align: center;
+        user-select: all;
+      }
+
+      h2 {
+        font-size: 3.8rem;
+        margin-bottom: 2.5rem;
+        letter-spacing: 0.18em;
+        color: #ff2929;
+        text-shadow:
+          0 0 18px #ff4444,
+          0 0 40px #ff0000;
+      }
+
+      p {
+        font-size: 4.7rem;
+        font-weight: 700;
+        letter-spacing: 0.25em;
+        margin-bottom: 3rem;
+        color: #ffa2a2;
+        text-shadow:
+          0 0 20px #ff7676,
+          0 0 50px #ff5656;
+      }
+
+      a {
+        font-family: 'Metal Mania', cursive, sans-serif;
+        font-weight: 700;
+        font-size: 1.3rem;
+        color: #ffdde1;
+        text-decoration: none;
+        padding: 0.9rem 2.5rem;
+        border-radius: 28px;
+        background: linear-gradient(135deg, #ff4444cc, #cc0000cc);
+        box-shadow:
+          0 0 15px #ff4444,
+          inset 0 0 20px #cc0000;
+        transition: background 0.35s ease, color 0.35s ease;
+        text-shadow: 1px 1px 3px #330000;
+      }
+
+      a:hover {
+        background: linear-gradient(135deg, #cc0000cc, #ff4444cc);
+        color: #ffe6e6;
+        box-shadow:
+          0 0 30px #ff6666,
+          inset 0 0 30px #ee2222;
+      }
+    </style>
+</head>
+<body>
+  <div class="resultado">
+    <h2>Clave generada</h2>
+    <p th:text="${claveGenerada}">Aquí aparecerá la clave generada</p>
+    <a th:href="@{/}">Volver al formulario</a>
+  </div>
+</body>
+</html>
